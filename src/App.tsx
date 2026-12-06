@@ -7,12 +7,11 @@ import { Section03Discover } from './components/Section03Discover';
 import { Section04HowItWorks } from './components/Section04HowItWorks';
 import { Section06FAQ } from './components/Section06FAQ';
 import { SupportedLanguage, detectUserLanguage } from './translations';
-import { HotmartCheckoutModal } from './components/HotmartCheckoutModal';
+import { HOTMART_CHECKOUT_URL } from './types';
 
 export default function App() {
   const [currentLang, setCurrentLang] = useState<SupportedLanguage>('de');
   const [detectedLang, setDetectedLang] = useState<SupportedLanguage>('de');
-  const [checkoutOpen, setCheckoutOpen] = useState(false);
 
   useEffect(() => {
     // 1. Check if user already manually selected a preferred language previously
@@ -52,7 +51,9 @@ export default function App() {
     setCurrentLang(lang);
   };
 
-  const openCheckout = () => setCheckoutOpen(true);
+  const openCheckout = () => {
+    window.location.assign(HOTMART_CHECKOUT_URL);
+  };
 
   return (
     <div className="min-h-screen bg-[#080d09] text-[#e3ded4] font-sans selection:bg-[#dfb76c] selection:text-[#080d09]">
@@ -83,13 +84,6 @@ export default function App() {
         {/* Section 06: HÄUFIG GESTELLTE FRAGEN & Rechtlicher Hinweis */}
           <Section06FAQ currentLang={currentLang} onCheckoutClick={openCheckout} />
         </main>
-
-        {checkoutOpen && (
-          <HotmartCheckoutModal
-            currentLang={currentLang}
-            onClose={() => setCheckoutOpen(false)}
-          />
-        )}
 
       </div>
   );

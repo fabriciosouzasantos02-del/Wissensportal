@@ -89,7 +89,6 @@ export const Section02Platform: React.FC<Section02PlatformProps> = ({ currentLan
               <button
                 type="button"
                 onClick={onCheckoutClick}
-                aria-haspopup="dialog"
                 id="section02-cta-portal"
                 className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#dfb76c] to-[#b88c34] text-[#080d09] font-bold text-base shadow-lg hover:shadow-[0_0_25px_rgba(223,183,108,0.4)] transition-all cursor-pointer"
               >

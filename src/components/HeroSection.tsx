@@ -66,7 +66,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ currentLang, onCheckou
           <button
             type="button"
             onClick={onCheckoutClick}
-            aria-haspopup="dialog"
             id="hero-cta-portal"
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-gradient-to-r from-[#e3bf73] via-[#dfb76c] to-[#ba8f3b] text-[#080d09] font-bold text-base sm:text-lg tracking-wide shadow-[0_4px_25px_rgba(223,183,108,0.35)] hover:shadow-[0_6px_35px_rgba(223,183,108,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all cursor-pointer"
           >

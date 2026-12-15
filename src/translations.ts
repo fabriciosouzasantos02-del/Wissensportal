@@ -341,12 +341,12 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec04Step3Footer: "Vielfältige Hausmittel-Formen",
 
     // Section 06
-    sec06Tag: "06 / HÄUFIG GESTELLTE FRAGEN",
+    sec06Tag: "05 / HÄUFIG GESTELLTE FRAGEN",
     sec06Title: "Alles Wichtige auf einen Blick.",
     faqItems: [
       {
         question: "Lehrt die Plattform, wie man schwere Krankheiten behandelt?",
-        answer: "Plazz vermittelt traditionelles Wissen zur Unterstützung, Vorbeugung und Linderung verschiedener chronischer Krankheiten und Schmerzen und dient als Ergänzung zur medizinischen Behandlung."
+        answer: "Die Plattform vermittelt traditionelles Wissen zur Unterstützung, Vorbeugung und Linderung verschiedener chronischer Krankheiten und Schmerzen und dient als Ergänzung zur medizinischen Behandlung."
       },
       {
         question: "Wo finde ich Heilpflanzen?",
@@ -354,7 +354,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       },
       {
         question: "Wie erhalte ich Zugriff?",
-        answer: "Sobald Sie das Formular bei Hotmart vollständig ausgefüllt haben, erhalten Sie umgehend eine E-Mail mit Ihren Zugangsdaten und dem direkten Link zur Webplattform. Sie können sofort loslegen."
+        answer: "Sobald Sie das Formular bei Hotmart vollständig ausgefüllt haben, erhalten Sie umgehend eine E-Mail mit Ihren Zugangsdaten und dem direkten Link zur Webplattform. Sie können sofort loslegen. Der Preis wird Ihnen vor der Zahlung im Checkout angezeigt – keine versteckten Kosten."
       },
       {
         question: "Kann ich es auf meinem Smartphone lesen?",
@@ -526,7 +526,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec04Step3Footer: "Diversas formas de remédios caseiros",
 
     // Section 06
-    sec06Tag: "06 / PERGUNTAS FREQUENTES",
+    sec06Tag: "05 / PERGUNTAS FREQUENTES",
     sec06Title: "Tudo o que você precisa saber.",
     faqItems: [
       {
@@ -711,7 +711,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec04Step3Footer: "Diverse home remedy formats",
 
     // Section 06
-    sec06Tag: "06 / FREQUENTLY ASKED QUESTIONS",
+    sec06Tag: "05 / FREQUENTLY ASKED QUESTIONS",
     sec06Title: "Everything you need to know at a glance.",
     faqItems: [
       {
@@ -896,7 +896,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec04Step3Footer: "Formatos variados de medicina tradicional",
 
     // Section 06
-    sec06Tag: "06 / PREGUNTAS FRECUENTES",
+    sec06Tag: "05 / PREGUNTAS FRECUENTES",
     sec06Title: "Todo lo importante en un vistazo.",
     faqItems: [
       {
@@ -1081,7 +1081,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec04Step3Footer: "Formats variés de remèdes naturels",
 
     // Section 06
-    sec06Tag: "06 / QUESTIONS FRÉQUEMMENT POSÉES",
+    sec06Tag: "05 / QUESTIONS FRÉQUEMMENT POSÉES",
     sec06Title: "L'essentiel en toute transparence.",
     faqItems: [
       {

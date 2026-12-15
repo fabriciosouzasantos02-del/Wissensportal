@@ -67,7 +67,7 @@ export const Section03Discover: React.FC<Section03DiscoverProps> = ({ currentLan
                 </div>
 
                 <h3 className="font-display text-base sm:text-lg font-bold text-[#f8f5ee] mb-2 leading-snug">
-                  {item.symbol} {item.title}
+                  {item.title}
                 </h3>
 
                 <p className="text-xs sm:text-sm text-[#cac1b0] leading-relaxed mb-4">
@@ -80,6 +80,16 @@ export const Section03Discover: React.FC<Section03DiscoverProps> = ({ currentLan
                 <div className="text-[11px] uppercase tracking-wider text-[#dfb76c] font-semibold flex items-center gap-1.5">
                   <span>{t.sec03HerbsLabel}</span>
                 </div>
+
+                {item.herbs && item.herbs.length > 0 && (
+                  <ul className="flex flex-wrap gap-1.5 m-0 p-0 list-none">
+                    {item.herbs.map((herb) => (
+                      <li key={herb} className="text-[11px] leading-tight px-2 py-1 rounded-full bg-black/40 text-[#e0d6c5] border border-white/10">
+                        {herb}
+                      </li>
+                    ))}
+                  </ul>
+                )}
 
                 {/* Botanical Illustration Image */}
                 {item.image && (

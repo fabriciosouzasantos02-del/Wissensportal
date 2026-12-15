@@ -7,7 +7,7 @@ import { Section03Discover } from './components/Section03Discover';
 import { Section04HowItWorks } from './components/Section04HowItWorks';
 import { Section06FAQ } from './components/Section06FAQ';
 import { SupportedLanguage, detectUserLanguage } from './translations';
-import { HOTMART_CHECKOUT_URL } from './types';
+import { checkoutUrlWithTracking } from './types';
 
 export default function App() {
   const [currentLang, setCurrentLang] = useState<SupportedLanguage>('de');
@@ -52,7 +52,7 @@ export default function App() {
   };
 
   const openCheckout = () => {
-    window.location.assign(HOTMART_CHECKOUT_URL);
+    window.location.assign(checkoutUrlWithTracking());
   };
 
   return (

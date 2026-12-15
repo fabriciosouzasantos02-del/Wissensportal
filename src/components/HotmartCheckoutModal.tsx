@@ -5,7 +5,7 @@ import {
   parsePhoneNumberFromString,
   type CountryCode,
 } from 'libphonenumber-js';
-import { HOTMART_CHECKOUT_URL } from '../types';
+import { checkoutUrlWithTracking } from '../types';
 import { SupportedLanguage, translations } from '../translations';
 
 interface HotmartCheckoutModalProps {
@@ -84,7 +84,7 @@ export const HotmartCheckoutModal: React.FC<HotmartCheckoutModalProps> = ({
     event.preventDefault();
 
     const phoneParts = splitPhoneForHotmart(phoneNumber, getDefaultPhoneCountry(currentLang));
-    const checkoutUrl = new URL(HOTMART_CHECKOUT_URL);
+    const checkoutUrl = new URL(checkoutUrlWithTracking());
     checkoutUrl.searchParams.set('name', name.trim());
     checkoutUrl.searchParams.set('email', email.trim());
     checkoutUrl.searchParams.set('phoneac', phoneParts.areaCode);

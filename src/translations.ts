@@ -284,7 +284,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✦',
         badge: 'Entgiftung & Stoffwechsel',
-        title: '✦ Leber, Nieren und Gallenblase',
+        title: 'Leber, Nieren und Gallenblase',
         description: 'Intensive traditionelle Heilmittel und natürliche Ressourcen für die tägliche Pflanzenpflege.',
         herbs: ['Löwenzahnwurzel', 'Mariendistel', 'Artischocke', 'Goldrute'],
         image: '/assets/category-liver-kidneys.webp'
@@ -292,7 +292,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◌',
         badge: 'Vitale Zirkulation',
-        title: '◌ Herz und Kreislauf',
+        title: 'Herz und Kreislauf',
         description: 'Traditionelle Rezepte und Achtsamkeitsübungen für Durchblutung und Wohlbefinden.',
         herbs: ['Weißdorn', 'Mistelkraut', 'Knoblauchextrakt', 'Melisse'],
         image: '/assets/category-circulation.webp'
@@ -300,7 +300,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✧',
         badge: 'Schmerzlinderung',
-        title: '✧ Chronische Schmerzen und Entzündungen',
+        title: 'Chronische Schmerzen und Entzündungen',
         description: 'Traditionelle Anwendungen umfassen Kompressen, Bäder, Öle und Salben.',
         herbs: ['Weidenrinde', 'Teufelskralle', 'Arnika-Öl', 'Beinwell'],
         image: '/assets/category-pain-inflammation.webp'
@@ -308,7 +308,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◈',
         badge: 'Prävention & Begleitung',
-        title: '◈ Chronische Erkrankungen und Beschwerden',
+        title: 'Chronische Erkrankungen und Beschwerden',
         description: 'Unterstützende und vorbeugende Anwendungen als Ergänzung zur professionellen Behandlung.',
         herbs: ['Kurkuma-Mazerat', 'Schwarzkümmelöl', 'Propolis', 'Schafgarbe'],
         image: '/assets/category-prevention-support.webp'
@@ -316,7 +316,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '⋆',
         badge: 'Ruhe & Abwehrkräfte',
-        title: '⋆ Nervensystem und Immunsystem',
+        title: 'Nervensystem und Immunsystem',
         description: 'Rezepte zur Linderung von Unruhe und Schlafproblemen sowie zur Stärkung der natürlichen Abwehrkräfte.',
         herbs: ['Passionsblume', 'Baldrianwurzel', 'Echinacea', 'Hagebutte'],
         image: '/assets/category-calm-immunity.webp'
@@ -469,7 +469,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✦',
         badge: 'Desintoxicação & Metabolismo',
-        title: '✦ Fígado, Rins e Vesícula Biliar',
+        title: 'Fígado, Rins e Vesícula Biliar',
         description: 'Remédios tradicionais intensivos e recursos naturais para o cuidado botânico diário.',
         herbs: ['Raiz de dente-de-leão', 'Cardo-mariano', 'Alcachofra', 'Vara-de-ouro'],
         image: '/assets/category-liver-kidneys.webp'
@@ -477,7 +477,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◌',
         badge: 'Circulação Vital',
-        title: '◌ Coração e Circulação Sanguínea',
+        title: 'Coração e Circulação Sanguínea',
         description: 'Receitas tradicionais e exercícios de atenção para circulação e bem-estar.',
         herbs: ['Espinheiro-branco', 'Visco', 'Extrato de alho', 'Erva-cidreira'],
         image: '/assets/category-circulation.webp'
@@ -485,7 +485,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✧',
         badge: 'Alívio da Dor',
-        title: '✧ Dores Crônicas e Inflamações',
+        title: 'Dores Crônicas e Inflamações',
         description: 'Aplicações tradicionais incluem compressas, banhos medicinais, óleos e pomadas.',
         herbs: ['Casca de salgueiro', 'Garra-do-diabo', 'Óleo de arnica', 'Confrei'],
         image: '/assets/category-pain-inflammation.webp'
@@ -493,7 +493,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◈',
         badge: 'Prevenção & Apoio',
-        title: '◈ Doenças Crônicas e Queixas Recorrentes',
+        title: 'Doenças Crônicas e Queixas Recorrentes',
         description: 'Aplicações preventivas e de apoio como complemento ao tratamento médico.',
         herbs: ['Macerado de cúrcuma', 'Óleo de cominho preto', 'Própolis', 'Mil-folhas'],
         image: '/assets/category-prevention-support.webp'
@@ -501,7 +501,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '⋆',
         badge: 'Calma & Imunidade',
-        title: '⋆ Sistema Nervoso e Sistema Imunológico',
+        title: 'Sistema Nervoso e Sistema Imunológico',
         description: 'Receitas para aliviar a ansiedade e insônia, além de fortalecer as defesas naturais.',
         herbs: ['Passiflora', 'Raiz de valeriana', 'Equinácea', 'Rosa-mosqueta'],
         image: '/assets/category-calm-immunity.webp'
@@ -654,7 +654,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✦',
         badge: 'Detox & Metabolism',
-        title: '✦ Liver, Kidneys, and Gallbladder',
+        title: 'Liver, Kidneys, and Gallbladder',
         description: 'Intensive traditional remedies and natural resources for daily botanical care.',
         herbs: ['Dandelion root', 'Milk thistle', 'Artichoke', 'Goldenrod'],
         image: '/assets/category-liver-kidneys.webp'
@@ -662,7 +662,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◌',
         badge: 'Vital Circulation',
-        title: '◌ Heart and Circulation',
+        title: 'Heart and Circulation',
         description: 'Traditional recipes and mindfulness exercises for circulation and well-being.',
         herbs: ['Hawthorn', 'Mistletoe', 'Garlic extract', 'Lemon balm'],
         image: '/assets/category-circulation.webp'
@@ -670,7 +670,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✧',
         badge: 'Pain Relief',
-        title: '✧ Chronic Pain and Inflammation',
+        title: 'Chronic Pain and Inflammation',
         description: 'Traditional applications include compresses, medicinal baths, oils, and salves.',
         herbs: ['Willow bark', 'Devil’s claw', 'Arnica oil', 'Comfrey'],
         image: '/assets/category-pain-inflammation.webp'
@@ -678,7 +678,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◈',
         badge: 'Prevention & Support',
-        title: '◈ Chronic Conditions and Recurrent Ailments',
+        title: 'Chronic Conditions and Recurrent Ailments',
         description: 'Preventative and supportive applications as a complement to medical care.',
         herbs: ['Turmeric extract', 'Black seed oil', 'Propolis', 'Yarrow'],
         image: '/assets/category-prevention-support.webp'
@@ -686,7 +686,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '⋆',
         badge: 'Calm & Immunity',
-        title: '⋆ Nervous System and Immune System',
+        title: 'Nervous System and Immune System',
         description: 'Recipes to relieve anxiety and insomnia, and to strengthen natural defenses.',
         herbs: ['Passionflower', 'Valerian root', 'Echinacea', 'Rosehips'],
         image: '/assets/category-calm-immunity.webp'
@@ -839,7 +839,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✦',
         badge: 'Desintoxicación & Metabolismo',
-        title: '✦ Hígado, Riñones y Vesícula Biliar',
+        title: 'Hígado, Riñones y Vesícula Biliar',
         description: 'Remedios tradicionales intensivos y recursos naturales para el cuidado botánico diario.',
         herbs: ['Raíz de diente de león', 'Cardo mariano', 'Alcachofa', 'Vara de oro'],
         image: '/assets/category-liver-kidneys.webp'
@@ -847,7 +847,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◌',
         badge: 'Circulación Vital',
-        title: '◌ Corazón y Circulación Sanguínea',
+        title: 'Corazón y Circulación Sanguínea',
         description: 'Recetas tradicionales y ejercicios de atención para la circulación y el bienestar.',
         herbs: ['Espino blanco', 'Muérdago', 'Extracto de ajo', 'Melisa'],
         image: '/assets/category-circulation.webp'
@@ -855,7 +855,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✧',
         badge: 'Alivio del Dolor',
-        title: '✧ Dolores Crónicos e Inflamaciones',
+        title: 'Dolores Crónicos e Inflamaciones',
         description: 'Las aplicaciones tradicionales incluyen compresas, baños medicinales, aceites y pomadas.',
         herbs: ['Corteza de sauce', 'Harpagofito', 'Aceite de árnica', 'Consuelda'],
         image: '/assets/category-pain-inflammation.webp'
@@ -863,7 +863,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◈',
         badge: 'Prevención & Apoyo',
-        title: '◈ Enfermedades Crónicas y Molestias Recurrentes',
+        title: 'Enfermedades Crónicas y Molestias Recurrentes',
         description: 'Aplicaciones preventivas y de apoyo como complemento al tratamiento médico.',
         herbs: ['Macerado de cúrcuma', 'Aceite de comino negro', 'Própolis', 'Milenrama'],
         image: '/assets/category-prevention-support.webp'
@@ -871,7 +871,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '⋆',
         badge: 'Calma & Inmunidad',
-        title: '⋆ Sistema Nervoso e Sistema Inmunológico',
+        title: 'Sistema Nervoso e Sistema Inmunológico',
         description: 'Recetas para aliviar la ansiedad y el insomnio, además de fortalecer las defensas naturales.',
         herbs: ['Pasiflora', 'Raíz de valeriana', 'Equinácea', 'Escaramujo'],
         image: '/assets/category-calm-immunity.webp'
@@ -1024,7 +1024,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✦',
         badge: 'Détox & Métabolisme',
-        title: '✦ Foie, Reins et Vésicule Biliaire',
+        title: 'Foie, Reins et Vésicule Biliaire',
         description: 'Remèdes traditionnels intensifs et ressources naturelles pour les soins botaniques quotidiens.',
         herbs: ['Racine de pissenlit', 'Chardon-Marie', 'Artichaut', 'Verge d’or'],
         image: '/assets/category-liver-kidneys.webp'
@@ -1032,7 +1032,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◌',
         badge: 'Circulation Vitale',
-        title: '◌ Cœur et Circulation Sanguine',
+        title: 'Cœur et Circulation Sanguine',
         description: 'Recettes traditionnelles et exercices d\'attention pour la circulation et le bien-être.',
         herbs: ['Aubépine', 'Gui', 'Extrait d’ail', 'Mélisse'],
         image: '/assets/category-circulation.webp'
@@ -1040,7 +1040,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '✧',
         badge: 'Soulagement de la Douleur',
-        title: '✧ Douleurs Chroniques et Inflammations',
+        title: 'Douleurs Chroniques et Inflammations',
         description: 'Les applications traditionnelles comprennent les compresses, les bains médicinaux, les huiles et les onguents.',
         herbs: ['Écorce de saule', 'Harpagophytum', 'Huile d’arnica', 'Consoude'],
         image: '/assets/category-pain-inflammation.webp'
@@ -1048,7 +1048,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '◈',
         badge: 'Prévention & Soutien',
-        title: '◈ Maladies Chroniques et Troubles Récurrents',
+        title: 'Maladies Chroniques et Troubles Récurrents',
         description: 'Applications préventives et de soutien en complément du traitement médical.',
         herbs: ['Macérat de curcuma', 'Huile de nigelle', 'Propolis', 'Achillée'],
         image: '/assets/category-prevention-support.webp'
@@ -1056,7 +1056,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       {
         symbol: '⋆',
         badge: 'Calme & Immunité',
-        title: '⋆ Système Nerveux et Système Immunitaire',
+        title: 'Système Nerveux et Système Immunitaire',
         description: 'Recettes pour soulager l\'anxiété et l\'insomnie, et renforcer les défenses naturelles.',
         herbs: ['Passiflore', 'Racine de valériane', 'Échinacée', 'Cynorrhodon'],
         image: '/assets/category-calm-immunity.webp'

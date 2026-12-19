@@ -94,6 +94,9 @@ export const Section06FAQ: React.FC<Section06FAQProps> = ({ currentLang, onCheck
                 <ArrowRight className="w-5 h-5 text-[#080d09]" />
               </button>
             </div>
+            <p className="text-sm sm:text-base font-semibold text-[#dfb76c] tracking-wide">
+              {t.footerInfo}
+            </p>
 
           </div>
         </div>
@@ -101,6 +104,10 @@ export const Section06FAQ: React.FC<Section06FAQProps> = ({ currentLang, onCheck
         {/* Footer & Disclaimer Section */}
         <footer className="pt-8 border-t border-white/10 text-center space-y-5 text-xs text-[#8d8576]">
           
+          <p className="text-sm sm:text-base font-semibold text-[#dfb76c] tracking-wide">
+            {t.footerInfo}
+          </p>
+
           {/* Organization & Group */}
           <div className="space-y-1">
             <h4 className="font-display font-semibold text-sm text-[#e0d6c5] tracking-wider uppercase">

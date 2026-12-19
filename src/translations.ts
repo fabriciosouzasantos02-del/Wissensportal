@@ -179,6 +179,7 @@ export interface TranslationBundle {
   finalDesc: string;
   finalCta: string;
   footerOrg: string;
+  footerInfo: string;
   footerDisclaimer: string;
   legalNotice: string;
   legalRedirectPart1: string;
@@ -365,6 +366,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     finalDesc: "Erhalten Sie sofortigen Zugang zu mehr als 300 Manuskripten und erprobten Rezepten aus dem Jahr 1910.",
     finalCta: "Ich möchte die Manuskripte jetzt!",
     footerOrg: "Naturopathia · Gruppe für natürliche Heilmethoden",
+    footerInfo: "5 Sprachen inklusive · 15 Tage Garantie",
     footerDisclaimer: "Bewährtes Informationsmaterial und historisch überliefertes Wissen. Dies ersetzt keine Beratung, Diagnose oder Behandlung durch medizinisches Fachpersonal. Ziehen Sie für Unterstützung und Diagnosen stets eine qualifizierte Fachkraft für Naturheilkunde hinzu.",
     legalNotice: "Rechtlicher Hinweis",
     legalRedirectPart1: "",
@@ -550,6 +552,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     finalDesc: "Receba acesso imediato a mais de 300 manuscritos e receitas testadas do ano de 1910.",
     finalCta: "Quero os manuscritos agora!",
     footerOrg: "Naturopatia · Grupo de Métodos Naturais de Cura",
+    footerInfo: "5 idiomas inclusos · Garantia de 15 dias",
     footerDisclaimer: "Material informativo e de preservação histórica. Não substitui consulta, diagnóstico ou acompanhamento de profissionais habilitados de saúde.",
     legalNotice: "Aviso Legal",
     legalRedirectPart1: "",
@@ -735,6 +738,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     finalDesc: "Get immediate access to more than 300 manuscripts and tested recipes from 1910.",
     finalCta: "I want the manuscripts now!",
     footerOrg: "Naturopathy · Natural Healing Group",
+    footerInfo: "5 languages included · 15-day guarantee",
     footerDisclaimer: "Educational and historical informational material. Not intended as medical diagnosis or individual treatment advice. Always seek qualified healthcare practitioners.",
     legalNotice: "Legal Notice",
     legalRedirectPart1: "",
@@ -920,6 +924,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     finalDesc: "Obtenga acceso inmediato a más de 300 manuscritos y recetas probadas del año 1910.",
     finalCta: "¡Quiero los manuscritos ahora!",
     footerOrg: "Naturopatía · Grupo de Métodos Naturales de Curación",
+    footerInfo: "5 idiomas incluidos · Garantía de 15 días",
     footerDisclaimer: "Material informativo tradicional. No sustituye la atención o diagnóstico de profesionales de la salud. Acuda siempre a profesionales titulados para su seguimiento.",
     legalNotice: "Aviso Legal",
     legalRedirectPart1: "",
@@ -1105,6 +1110,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     finalDesc: "Recevez un accès immédiat à plus de 300 manuscrits et recettes éprouvées datant de 1910.",
     finalCta: "Je veux les manuscrits maintenant !",
     footerOrg: "Naturopathie · Groupe de Méthodes Naturelles de Guérison",
+    footerInfo: "5 langues incluses · Garantie de 15 jours",
     footerDisclaimer: "Contenu informatif et historique. Ne remplace en aucun cas un avis, diagnostic ou traitement médical. Consultez toujours un praticien qualifié.",
     legalNotice: "Mentions Légales",
     legalRedirectPart1: "",

@@ -176,6 +176,12 @@ export interface TranslationBundle {
   sec06Title: string;
   faqItems: TranslationFaq[];
   microYesQ1: string;
+  navSec01: string;
+  navSec02: string;
+  navSec03: string;
+  navSec04: string;
+  navFaq: string;
+  navQuestions: string;
   microYesQ2: string;
   microYesQ3: string;
   finalCallout: string;
@@ -366,6 +372,12 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       }
     ],
     microYesQ1: "Haben Sie sich schon gefragt, was Ihre Großeltern noch wussten – und heute kaum noch jemand lehrt?",
+    navSec01: "Pharmaindustrie",
+    navSec02: "Die Plattform",
+    navSec03: "Entdecken",
+    navSec04: "So funktioniert es",
+    navFaq: "FAQ",
+    navQuestions: "Drei Fragen",
     microYesQ2: "Glauben Sie, dass altes Wissen nicht verloren ist, sondern nur vergessen wurde?",
     microYesQ3: "Würden Sie gern selbst in den Manuskripten von 1910 blättern und sich Ihr eigenes Bild machen?",
     finalCallout: "Entscheiden Sie sich noch heute für ein bewussteres und natürlicheres Leben.",
@@ -555,6 +567,12 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       }
     ],
     microYesQ1: "Você já se perguntou o que seus avós ainda sabiam — e que hoje quase ninguém ensina?",
+    navSec01: "Indústria farmacêutica",
+    navSec02: "A plataforma",
+    navSec03: "Descobrir",
+    navSec04: "Como funciona",
+    navFaq: "FAQ",
+    navQuestions: "Três perguntas",
     microYesQ2: "Você acredita que o conhecimento antigo não se perdeu, apenas foi esquecido?",
     microYesQ3: "Gostaria de folhear você mesmo os manuscritos de 1910 e tirar suas próprias conclusões?",
     finalCallout: "Tome hoje a decisão por uma vida mais consciente e natural.",
@@ -744,6 +762,12 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       }
     ],
     microYesQ1: "Have you ever wondered what your grandparents still knew — and hardly anyone teaches today?",
+    navSec01: "Big Pharma",
+    navSec02: "The platform",
+    navSec03: "Discover",
+    navSec04: "How it works",
+    navFaq: "FAQ",
+    navQuestions: "Three questions",
     microYesQ2: "Do you believe old knowledge was not lost, only forgotten?",
     microYesQ3: "Would you like to leaf through the 1910 manuscripts yourself and form your own view?",
     finalCallout: "Make the decision today for a more conscious and natural way of living.",
@@ -933,6 +957,12 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       }
     ],
     microYesQ1: "¿Alguna vez se ha preguntado qué sabían aún sus abuelos y hoy casi nadie enseña?",
+    navSec01: "Industria farmacéutica",
+    navSec02: "La plataforma",
+    navSec03: "Descubrir",
+    navSec04: "Cómo funciona",
+    navFaq: "FAQ",
+    navQuestions: "Tres preguntas",
     microYesQ2: "¿Cree que el saber antiguo no se perdió, sino que solo fue olvidado?",
     microYesQ3: "¿Le gustaría hojear usted mismo los manuscritos de 1910 y formarse su propia opinión?",
     finalCallout: "Tome hoy la decisión de vivir de manera más consciente y natural.",
@@ -1122,6 +1152,12 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       }
     ],
     microYesQ1: "Vous êtes-vous déjà demandé ce que vos grands-parents savaient encore — et que presque plus personne n'enseigne ?",
+    navSec01: "Industrie pharmaceutique",
+    navSec02: "La plateforme",
+    navSec03: "Découvrir",
+    navSec04: "Comment ça marche",
+    navFaq: "FAQ",
+    navQuestions: "Trois questions",
     microYesQ2: "Pensez-vous que le savoir ancien n'est pas perdu, mais simplement oublié ?",
     microYesQ3: "Aimeriez-vous feuilleter vous-même les manuscrits de 1910 et vous faire votre propre idée ?",
     finalCallout: "Prenez aujourd'hui la décision d'une vie plus consciente et naturelle.",

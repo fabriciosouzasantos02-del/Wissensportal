@@ -70,7 +70,7 @@ export const Section06FAQ: React.FC<Section06FAQProps> = ({ currentLang, onCheck
         </div>
 
         {/* Three archive questions before the final box */}
-        <div className="rounded-xl bg-[#0f1711] border border-[#c5a059]/30 p-5 sm:p-6 mb-10">
+        <div id="perguntas" className="rounded-xl bg-[#0f1711] border border-[#c5a059]/30 p-5 sm:p-6 mb-10">
           <ul className="space-y-3 m-0 p-0 list-none">
             {[t.microYesQ1, t.microYesQ2, t.microYesQ3].map((question) => (
               <li key={question} className="flex items-start gap-2.5 text-sm sm:text-base text-[#c8c0b0] leading-relaxed font-serif-body">

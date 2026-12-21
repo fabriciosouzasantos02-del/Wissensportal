@@ -114,6 +114,23 @@ export const LanguageBanner: React.FC<LanguageBannerProps> = ({
           </div>
         </div>
       </div>
+      {/* Section menu */}
+      <nav aria-label="Sections" className="border-t border-[#c5a059]/15">
+        <div className="max-w-6xl mx-auto px-3 sm:px-4 py-1.5 flex items-center gap-1 sm:gap-2 overflow-x-auto whitespace-nowrap [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          {[
+            ['#sektion-01', t.navSec01],
+            ['#sektion-02', t.navSec02],
+            ['#sektion-03', t.navSec03],
+            ['#sektion-04', t.navSec04],
+            ['#sektion-06', t.navFaq],
+            ['#perguntas', t.navQuestions],
+          ].map(([href, label]) => (
+            <a key={href} href={href} className="px-2 py-1 rounded-md text-[11px] sm:text-xs font-medium text-[#d6cebf] hover:text-[#e6c278] hover:bg-[#142016] transition-colors">
+              {label}
+            </a>
+          ))}
+        </div>
+      </nav>
     </div>
   );
 };

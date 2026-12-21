@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @layer base {
+  html { scroll-behavior: smooth; }
+  section[id], div[id="perguntas"] { scroll-margin-top: 7.5rem; }
   :root {
     --font-serif: 'Cormorant Garamond', Georgia, serif;
     --font-display: 'Cinzel', serif;

@@ -34,6 +34,21 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ currentLang, onCheckou
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#162319] border border-[#c5a059]/40 text-[#dfb76c] text-xs sm:text-sm font-semibold tracking-wider uppercase shadow-lg shadow-black/40 mb-4 animate-fade-in">
           <BookOpen className="w-3.5 h-3.5 text-[#e6c278]" />
           <span>{t.eyebrow}</span>
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            className="h-4 w-4 shrink-0"
+          >
+            <circle cx="12" cy="12" r="10" fill="#1877F2" />
+            <path
+              d="M8.2 12.6l2.4 2.4 5.2-5.4"
+              fill="none"
+              stroke="#ffffff"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
         </div>
 
         {/* Main Headline */}

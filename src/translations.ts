@@ -175,6 +175,9 @@ export interface TranslationBundle {
   sec06Tag: string;
   sec06Title: string;
   faqItems: TranslationFaq[];
+  microYesQ1: string;
+  microYesQ2: string;
+  microYesQ3: string;
   finalCallout: string;
   finalDesc: string;
   finalCta: string;
@@ -362,6 +365,9 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
         answer: "Ja, absolut. Die gesamte Plattform wurde speziell für Smartphones und Tablets optimiert. Sie funktioniert reibungslos in jedem mobilen Browser (inklusive WhatsApp, Instagram und Facebook Webviews), benötigt keinen Speicherplatz auf Ihrem Gerät und passt sich allen Bildschirmgrößen perfekt an."
       }
     ],
+    microYesQ1: "Haben Sie sich schon gefragt, was Ihre Großeltern noch wussten – und heute kaum noch jemand lehrt?",
+    microYesQ2: "Glauben Sie, dass altes Wissen nicht verloren ist, sondern nur vergessen wurde?",
+    microYesQ3: "Würden Sie gern selbst in den Manuskripten von 1910 blättern und sich Ihr eigenes Bild machen?",
     finalCallout: "Entscheiden Sie sich noch heute für ein bewussteres und natürlicheres Leben.",
     finalDesc: "Erhalten Sie sofortigen Zugang zu mehr als 300 Manuskripten und erprobten Rezepten aus dem Jahr 1910.",
     finalCta: "Ich möchte die Manuskripte jetzt!",
@@ -548,6 +554,9 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
         answer: "Sim, com certeza. Toda a plataforma foi especialmente desenhada para smartphones e tablets. Funciona perfeitamente em qualquer navegador (incluindo navegadores internos de WhatsApp, Instagram e Facebook) sem ocupar espaço no aparelho."
       }
     ],
+    microYesQ1: "Você já se perguntou o que seus avós ainda sabiam — e que hoje quase ninguém ensina?",
+    microYesQ2: "Você acredita que o conhecimento antigo não se perdeu, apenas foi esquecido?",
+    microYesQ3: "Gostaria de folhear você mesmo os manuscritos de 1910 e tirar suas próprias conclusões?",
     finalCallout: "Tome hoje a decisão por uma vida mais consciente e natural.",
     finalDesc: "Receba acesso imediato a mais de 300 manuscritos e receitas testadas do ano de 1910.",
     finalCta: "Quero os manuscritos agora!",
@@ -734,6 +743,9 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
         answer: "Yes, absolutely. The platform was created specifically for smartphones and tablets. It runs smoothly in any mobile browser (including WhatsApp, Instagram, and Facebook in-app browsers) without requiring local storage."
       }
     ],
+    microYesQ1: "Have you ever wondered what your grandparents still knew — and hardly anyone teaches today?",
+    microYesQ2: "Do you believe old knowledge was not lost, only forgotten?",
+    microYesQ3: "Would you like to leaf through the 1910 manuscripts yourself and form your own view?",
     finalCallout: "Make the decision today for a more conscious and natural way of living.",
     finalDesc: "Get immediate access to more than 300 manuscripts and tested recipes from 1910.",
     finalCta: "I want the manuscripts now!",
@@ -920,6 +932,9 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
         answer: "Sí, por supuesto. La plataforma fue concebida expresamente para teléfonos móviles y tablets. Funciona de manera óptima en cualquier navegador móvil (incluyendo navegadores integrados de WhatsApp, Instagram y Facebook) sin ocupar almacenamiento."
       }
     ],
+    microYesQ1: "¿Alguna vez se ha preguntado qué sabían aún sus abuelos y hoy casi nadie enseña?",
+    microYesQ2: "¿Cree que el saber antiguo no se perdió, sino que solo fue olvidado?",
+    microYesQ3: "¿Le gustaría hojear usted mismo los manuscritos de 1910 y formarse su propia opinión?",
     finalCallout: "Tome hoy la decisión de vivir de manera más consciente y natural.",
     finalDesc: "Obtenga acceso inmediato a más de 300 manuscritos y recetas probadas del año 1910.",
     finalCta: "¡Quiero los manuscritos ahora!",
@@ -1106,6 +1121,9 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
         answer: "Oui, parfaitement. L'ensemble de la plateforme a été pensé pour téléphones mobiles et tablettes. Elle fonctionne sur tout navigateur mobile (y compris les navigateurs intégrés de WhatsApp, Instagram et Facebook) sans saturer l'espace de votre appareil."
       }
     ],
+    microYesQ1: "Vous êtes-vous déjà demandé ce que vos grands-parents savaient encore — et que presque plus personne n'enseigne ?",
+    microYesQ2: "Pensez-vous que le savoir ancien n'est pas perdu, mais simplement oublié ?",
+    microYesQ3: "Aimeriez-vous feuilleter vous-même les manuscrits de 1910 et vous faire votre propre idée ?",
     finalCallout: "Prenez aujourd'hui la décision d'une vie plus consciente et naturelle.",
     finalDesc: "Recevez un accès immédiat à plus de 300 manuscrits et recettes éprouvées datant de 1910.",
     finalCta: "Je veux les manuscrits maintenant !",

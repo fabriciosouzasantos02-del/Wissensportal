@@ -69,6 +69,18 @@ export const Section06FAQ: React.FC<Section06FAQProps> = ({ currentLang, onCheck
           })}
         </div>
 
+        {/* Three archive questions before the final box */}
+        <div className="rounded-xl bg-[#0f1711] border border-[#c5a059]/30 p-5 sm:p-6 mb-10">
+          <ul className="space-y-3 m-0 p-0 list-none">
+            {[t.microYesQ1, t.microYesQ2, t.microYesQ3].map((question) => (
+              <li key={question} className="flex items-start gap-2.5 text-sm sm:text-base text-[#c8c0b0] leading-relaxed font-serif-body">
+                <span aria-hidden="true" className="text-[#dfb76c] shrink-0">✦</span>
+                <span>{question}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* Final High-Converting CTA Box */}
         <div className="rounded-3xl p-1 bg-gradient-to-br from-[#dfb76c] via-[#b88c34] to-[#1e2e22] shadow-[0_0_60px_rgba(223,183,108,0.25)] mb-16">
           <div className="bg-[#0b120d] rounded-[22px] p-6 sm:p-10 text-center space-y-6">

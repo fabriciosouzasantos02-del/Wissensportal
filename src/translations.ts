@@ -358,7 +358,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       },
       {
         question: "Wie erhalte ich Zugriff?",
-        answer: "Sobald Sie das Formular bei Hotmart vollständig ausgefüllt haben, erhalten Sie umgehend eine E-Mail mit Ihren Zugangsdaten und dem direkten Link zur Webplattform. Sie können sofort loslegen. Der Preis wird Ihnen vor der Zahlung im Checkout angezeigt – keine versteckten Kosten."
+        answer: "Sobald Sie das Formular bei Hotmart vollständig ausgefüllt haben, erhalten Sie umgehend eine E-Mail mit Ihren Zugangsdaten und dem direkten Link zur Webplattform. Sie können sofort loslegen."
       },
       {
         question: "Kann ich es auf meinem Smartphone lesen?",
@@ -547,7 +547,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       },
       {
         question: "Como recebo o acesso?",
-        answer: "Logo após preencher todo o formulário pela Hotmart, você receberá instantaneamente um e-mail com seus dados de acesso e o link direto para a plataforma web. Pode começar na hora. O preço é mostrado antes do pagamento no checkout – sem custos escondidos."
+        answer: "Logo após preencher todo o formulário pela Hotmart, você receberá instantaneamente um e-mail com seus dados de acesso e o link direto para a plataforma web. Pode começar na hora."
       },
       {
         question: "Posso acessar pelo meu celular?",
@@ -736,7 +736,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       },
       {
         question: "How do I receive access?",
-        answer: "As soon as you complete the form through Hotmart, you will immediately receive an email with your access details and the direct link to the web platform. You can get started right away. The price is shown before payment at checkout – no hidden costs."
+        answer: "As soon as you complete the form through Hotmart, you will immediately receive an email with your access details and the direct link to the web platform. You can get started right away."
       },
       {
         question: "Can I use it on my smartphone?",
@@ -925,7 +925,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       },
       {
         question: "¿Cómo recibo el acceso?",
-        answer: "En cuanto complete todo el formulario a través de Hotmart, recibirá inmediatamente un correo electrónico con sus datos de acceso y el enlace directo a la plataforma web. Podrá empezar enseguida. El precio se muestra antes del pago en el checkout, sin costes ocultos."
+        answer: "En cuanto complete todo el formulario a través de Hotmart, recibirá inmediatamente un correo electrónico con sus datos de acceso y el enlace directo a la plataforma web. Podrá empezar enseguida."
       },
       {
         question: "¿Puedo leerlo en mi teléfono móvil?",
@@ -1114,7 +1114,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
       },
       {
         question: "Comment reçois-je l'accès ?",
-        answer: "Dès que vous aurez rempli le formulaire Hotmart, vous recevrez immédiatement un e-mail contenant vos identifiants et le lien direct vers la plateforme en ligne. Vous pourrez commencer tout de suite. Le prix est affiché avant le paiement lors du checkout, sans frais cachés."
+        answer: "Dès que vous aurez rempli le formulaire Hotmart, vous recevrez immédiatement un e-mail contenant vos identifiants et le lien direct vers la plateforme en ligne. Vous pourrez commencer tout de suite."
       },
       {
         question: "Puis-je l'utiliser sur mon smartphone ?",

@@ -215,7 +215,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     statSolutionsLine1: "NATÜRLICHE LÖSUNGEN",
     statSolutionsLine2: "UND TECHNIKEN",
     groupBadge: "GRUPPE FÜR NATÜRLICHE HEILMETHODEN",
-    botanicalDesc: "20 namentlich genannte Heilmittel in 5 Bereichen des Archivs 1910 – Rezepturen, Tinkturen, Kräuterextrakte und überlieferte Manuskripte, aufbereitet in einer intuitiven Web-App.",
+    botanicalDesc: "Umfassende Rezepturen, Tinkturen, Kräuterextrakte und überlieferte Manuskripte direkt in einer intuitiven Web-App aufbereitet.",
 
     // VSL & Modal
     vslDossierTag: "Dossier 1910 · Archiv-Enthüllung",
@@ -283,7 +283,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec03Title: "Ein klarer Weg durch die natürliche Hausapotheke.",
     sec03Desc1: "Techniken und Ressourcen für Erste Hilfe und Notfälle zu Hause. Überlieferte Manuskripte, natürliche Ressourcen, Rezepte und natürliche Heilmittel, die über Generationen verborgen waren.",
     sec03ShoppingList: "Einkaufsliste mit Zutaten und natürlichen Ressourcen für die Zubereitung.",
-    sec03Sub: "5 Bereiche des Archivs 1910 mit 20 namentlich genannten Heilmitteln – gegliedert nach Körperbereichen und Alltagssituationen, von ersten Eindrücken bis zur praktischen Anwendung.",
+    sec03Sub: "Die Inhalte sind nach Körperbereichen und Alltagssituationen gegliedert – von ersten Eindrücken bis zur praktischen Anwendung.",
     sec03HerbsLabel: "Überlieferte Heilmittel:",
     categories: [
       {
@@ -405,7 +405,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     statSolutionsLine1: "SOLUÇÕES NATURAIS",
     statSolutionsLine2: "E TÉCNICAS",
     groupBadge: "GRUPO DE MÉTODOS NATURAIS DE CURA",
-    botanicalDesc: "20 remédios naturais nomeados em 5 áreas do Arquivo 1910 – receitas, tinturas, extratos de ervas e manuscritos ancestrais reunidos em um Web-App intuitivo.",
+    botanicalDesc: "Receitas abrangentes, tinturas, extratos de ervas e manuscritos ancestrais reunidos em um Web-App intuitivo.",
 
     // VSL & Modal
     vslDossierTag: "Dossiê 1910 · Revelação do Arquivo",
@@ -473,7 +473,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec03Title: "Um caminho claro pela farmácia caseira natural.",
     sec03Desc1: "Técnicas e recursos para primeiros socorros em casa. Manuscritos herdados, recursos botânicos, receitas e remédios naturais mantidos em segredo por gerações.",
     sec03ShoppingList: "Lista de compras com ingredientes e recursos naturais para o preparo.",
-    sec03Sub: "5 áreas do Arquivo 1910 com 20 remédios naturais nomeados – organizadas por áreas corporais e situações do dia a dia, das primeiras impressões à aplicação prática.",
+    sec03Sub: "Os conteúdos são organizados por áreas corporais e situações do dia a dia – das primeiras impressões à aplicação prática.",
     sec03HerbsLabel: "Remédios ancestrais:",
     categories: [
       {
@@ -595,7 +595,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     statSolutionsLine1: "NATURAL REMEDIES",
     statSolutionsLine2: "AND METHODS",
     groupBadge: "NATURAL HEALING METHODS GROUP",
-    botanicalDesc: "20 named natural remedies across 5 areas of the 1910 Archive – recipes, tinctures, herbal extracts and ancestral manuscripts in one intuitive Web-App.",
+    botanicalDesc: "Comprehensive recipes, tinctures, herbal extracts, and ancestral manuscripts made accessible in an intuitive Web-App.",
 
     // VSL & Modal
     vslDossierTag: "Dossier 1910 · Archive Revelation",
@@ -663,7 +663,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec03Title: "A clear path through the natural home pharmacy.",
     sec03Desc1: "Techniques and resources for first aid at home. Inherited manuscripts, botanical resources, recipes, and natural remedies kept secret for generations.",
     sec03ShoppingList: "Shopping list with ingredients and natural resources for preparation.",
-    sec03Sub: "5 areas of the 1910 Archive with 20 named natural remedies – organized by body areas and everyday situations, from first impressions to practical application.",
+    sec03Sub: "The contents are organized by body areas and everyday situations – from first impressions to practical application.",
     sec03HerbsLabel: "Ancestral remedies:",
     categories: [
       {
@@ -785,7 +785,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     statSolutionsLine1: "SOLUCIONES NATURALES",
     statSolutionsLine2: "Y TÉCNICAS",
     groupBadge: "GRUPO DE MÉTODOS NATURALES DE CURACIÓN",
-    botanicalDesc: "20 remedios naturales nombrados en 5 áreas del Archivo 1910: recetas, tinturas, extractos y manuscritos antiguos en una Web-App intuitiva.",
+    botanicalDesc: "Recetas detalladas, tinturas, extractos y manuscritos antiguos presentados en una Web-App intuitiva.",
 
     // VSL & Modal
     vslDossierTag: "Dossier 1910 · Revelación del Archivo",
@@ -853,7 +853,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec03Title: "Un camino claro a través de la farmacia casera natural.",
     sec03Desc1: "Técnicas y recursos para primeros auxilios en casa. Manuscritos heredados, recursos botánicos, recetas y remedios naturales guardados en secreto durante generaciones.",
     sec03ShoppingList: "Lista de compras con ingredientes y recursos naturales para la preparación.",
-    sec03Sub: "5 áreas del Archivo 1910 con 20 remedios naturales nombrados, organizadas por áreas corporales y situaciones cotidianas, desde las primeras impresiones hasta la aplicación práctica.",
+    sec03Sub: "Los contenidos están organizados por áreas corporais y situaciones cotidianas, desde las primeras impresiones hasta la aplicación práctica.",
     sec03HerbsLabel: "Remedios ancestrales:",
     categories: [
       {
@@ -975,7 +975,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     statSolutionsLine1: "SOLUTIONS NATURELLES",
     statSolutionsLine2: "ET TECHNIQUES",
     groupBadge: "GROUPE DE MÉTHODES NATURELLES DE GUÉRISON",
-    botanicalDesc: "20 remèdes naturels nommés dans 5 domaines des Archives 1910 : formulations, teintures, extraits végétaux et manuscrits anciens réunis dans une Web-App intuitive.",
+    botanicalDesc: "Formulations complètes, teintures, extraits végétaux et manuscrits anciens réunis dans une Web-App intuitive.",
 
     // VSL & Modal
     vslDossierTag: "Dossier 1910 · Révélation d'Archive",
@@ -1043,7 +1043,7 @@ export const translations: Record<SupportedLanguage, TranslationBundle> = {
     sec03Title: "Un chemin clair à travers la pharmacie naturelle maison.",
     sec03Desc1: "Techniques et ressources pour les premiers secours à domicile. Manuscrits hérités, ressources botaniques, recettes et remèdes naturels gardés secrets pendant des générations.",
     sec03ShoppingList: "Liste de courses avec ingrédients et ressources naturelles pour la préparation.",
-    sec03Sub: "5 domaines des Archives 1910 avec 20 remèdes naturels nommés – organisés par zones corporelles et situations du quotidien, des premières impressions à l'application pratique.",
+    sec03Sub: "Les contenus sont organisés par zones corporelles et situations du quotidien – des premières impressions à l'application pratique.",
     sec03HerbsLabel: "Remèdes ancestraux :",
     categories: [
       {

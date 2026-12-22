@@ -31,8 +31,44 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1210643465259587');
+      fbq('track', 'PageView');
+      fbq('track', 'ViewContent', {content_name: 'Heilkunst Receitas'});
+
+      // InitiateCheckout: any click heading to the Hotmart checkout.
+      // Covers direct pay.hotmart.com links, the page CTA buttons
+      // (which navigate via window.location.assign) and the checkout
+      // modal submit. Capture phase so it fires before navigation.
+      document.addEventListener('click', function (event) {
+        var target = event.target;
+        if (!target || typeof target.closest !== 'function') return;
+        var checkoutClick = target.closest(
+          'a[href*="pay.hotmart.com"], ' +
+          '#hero-cta-portal, #section02-cta-portal, #cta-final-manuskript, ' +
+          'dialog[aria-labelledby="hotmart-checkout-title"] button[type="submit"]'
+        );
+        if (checkoutClick && typeof window.fbq === 'function') {
+          window.fbq('track', 'InitiateCheckout', {content_name: 'Heilkunst Receitas'});
+        }
+      }, true);
+    </script>
+    <!-- End Meta Pixel Code -->
   </head>
   <body class="bg-[#080d09] text-[#e3ded4] antialiased selection:bg-[#c5a059] selection:text-[#080d09] overflow-x-hidden min-h-screen">
+    <noscript><img height="1" width="1" style="display:none" alt=""
+      src="https://www.facebook.com/tr?id=1210643465259587&ev=PageView&noscript=1"
+    /></noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
